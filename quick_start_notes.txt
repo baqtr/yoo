@@ -1,0 +1,2 @@
+ضع عنوان XMR في config.env قبل رفع الملفات إلى Heroku.
+بعد الرفع تأكد من تشغيل worker من تبويب Resources في Heroku.
